@@ -1,12 +1,12 @@
-### Kelroy James — Supply Chain Assurance | Governance, Risk & Compliance
+### Kelroy James: Supply Chain Assurance | Governance, Risk & Compliance
 
-18 years in Defence logistics and supply chain assurance, now building the case for third-party risk, GRC consulting and internal audit roles in professional services, banking and defence.
+I have 18 years of experience in Defence logistics and supply chain assurance, with a focus on first-line controls.
 
-**What I actually do:** close the gap between what the records say and what's physically true — through systematic controls, risk-based auditing, and increasingly the data and automation tools that make assurance faster to prove.
+**What I do:** I work to close the gap between what the records say and what is physically true, using systematic controls and, increasingly, data and automation tools.
 
-- 🔍 **Portfolio:** [kelroyjames.com](https://kelroyjames.com) — case studies with real quantified outcomes, plus published frameworks (OSINT supplier verification, military-to-civilian skills translation, AI governance mapped to Royal Navy assurance models, change management)
-- 🎓 **Currently:** MSc Supply Chain and Logistics Management (Defence Logistics Staff Course); ISO/IEC 27001, 42001 & 27701 Lead Auditor; Fellow of Management Systems Auditing (FellowMSA)
-- 🎯 **Looking for:** conversations with people in third-party risk, GRC, internal audit or supply chain assurance — at professional services firms, banks, or defence primes
-- 📫 **Reach me:** [LinkedIn](https://linkedin.com/in/kelroy-james)
+- 🔍 **Portfolio:** [kelroyjames.com](https://kelroyjames.com), with case studies and frameworks on OSINT supplier verification, military-to-civilian skills translation, AI governance and change management
+- 🎓 **Study and credentials:** MSc Supply Chain and Logistics Management; ISO/IEC 27001, 42001 and 27701 trained lead auditor; Fellow of Management Systems Auditing (FellowMSA)
+- 🎯 **Interests:** third-party risk, supply chain assurance and AI governance
+- 📫 **Contact:** [LinkedIn](https://linkedin.com/in/kelroy-james)
 
-*This profile's main project is the [portfolio site](https://github.com/kelroyjames/kelroyjames.github.io). Everything else here is older learning work from bootcamps and Forage programmes — kept for the record, not current output.*
+*This profile's main project is the portfolio site. Everything else here is older learning work from bootcamps and Forage programmes, kept for the record.*
